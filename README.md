@@ -6,7 +6,7 @@ I'm Yutong Lei, a software engineer and AI/ML practitioner who enjoys building p
 
 - M.S. in Computer Science from the **University of California, Irvine (UC Irvine)**.
 - Interested in machine learning, backend development, and applied AI.
-- Seeking **Software Engineer, AI Engineer, and Machine Learning Engineer** opportunities.
+- Seeking **AI Engineer, Machine Learning Engineer, and Software Engineer** opportunities.
 
 ## Tech Stack
 
