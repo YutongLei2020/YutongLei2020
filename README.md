@@ -1,6 +1,6 @@
 # Hi, I'm Yutong!
 
-I'm Yutong Lei, a software engineer and AI/ML practitioner who enjoys building practical AI-powered applications. My experience spans backend APIs, retrieval-augmented generation (RAG), computer vision, and deep learning research.
+I'm Yutong Lei, a software engineer and AI/ML practitioner who enjoys building practical AI-powered applications. My experience spans computer vision, deep learning research, backend APIs, and retrieval-augmented generation (RAG).
 
 ## About Me
 
